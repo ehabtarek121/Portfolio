@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network Engineer Portfolio | Ehab Mohamed</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo"><i class="fa-solid fa-network-wired"></i> Ehab Mohamed</a>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects & Labs</a></li>
+                <li><a href="#contact" class="btn-primary">Connect</a></li>
+            </ul>
+            <div class="nav-controls">
+                
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="mobile-toggle" id="mobile-toggle"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <header id="hero" class="hero-section">
+        <div class="hero-content">
+            <span class="badge">Available for Infrastructure Roles</span>
+            <h1>Ehab Mohamed</h1>
+            <h2>Mid-Level Network Engineer</h2>
+            <p>Detail-oriented Associate Network Infrastructure Engineer combining CCNA and CCNP routing frameworks with core MCSA system administration. Focused on deploying high-availability local networks, optimizing switching fabrics, and streamlining day-to-day enterprise user operations.</p>
+            <div class="cert-badges">
+                <span class="cert"><i class="fa-solid fa-network-wired"></i> Cisco CCNA</span>
+                <span class="cert"><i class="fa-solid fa-layer-group"></i> Cisco CCNP Encore</span>
+                <span class="cert"><i class="fa-brands fa-windows"></i> Microsoft MCSA</span>
+            </div>
+            <div class="hero-buttons">
+                <a href="/ehabTarek.pdf" download="ehabTarek.pdf" class="btn-secondary"> <i class="fa-solid fa-file-arrow-down"></i>  Download CV</a>
+                <a href="#contact" class="btn-primary">Get In Touch</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section container">
+        <div class="section-header">
+            <h2>About Me</h2>
+            <p>The bridge between raw hardware and Networkarchitecture.</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-card">
+                <i class="fa-solid fa-server icon-blue"></i>
+                <h3>Network & System Alignment</h3>
+                <p>A network is only as good as the systems running on it. By combining Cisco routing expertise with MCSA Active Directory and DNS management, I ensure seamless infrastructure coordination from the physical switch up to the server level.</p>
+            </div>
+            <div class="about-card">
+                <i class="fa-solid fa-terminal icon-green"></i>
+                <h3>Methodical Troubleshooting</h3>
+                <p>Downtime is expensive. I approach network issues methodically through the OSI model, utilizing packet-level diagnostics and clear documentation to quickly isolate faults across routing tables, switches, and Windows Server environments.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Technical Infrastructure Stack</h2>
+                <p>Core competencies validated by enterprise deployments and rigorous testing environments.</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skills-category">
+                    <h3><i class="fa-solid fa-route"></i> Advanced Routing </h3>
+                    <ul>
+                        <li>OSPFv2/v3 & EIGRP deployment</li>
+                        <li>BGP peering & route filtering</li>
+                        <li>IPv4/IPv6 addressing & Subnetting</li>
+                        <li>Route Redistribution & Path Control</li>
+                    </ul>
+                </div>
+                <div class="skills-category">
+                    <h3><i class="fa-solid fa-shield-virus"></i> Enterprise Switching </h3>
+                    <ul>
+                        <li>VLANs, [ 802.1Q , ISL ] trunking & Inter-VLAN , SVI </li>
+                        <li>Spanning Tree Protocol (RSTP/MST,PVST+, RPVSR )</li>
+                        <li>EtherChannel (LACP/PAgP) setup</li>
+                        <li>First Hop Redundancy (HSRP/VRRP)</li>
+                    </ul>
+                </div>
+                <div class="skills-category">
+                    <h3><i class="fa-solid fa-gears"></i> Systems Administration</h3>
+                    <ul>
+                        <li>Windows Server Administration</li>
+                        <li>Active Directory & Group Policy (GPO)</li>
+                        <li>DNS, DHCP, FTP, Print Servers</li>
+                        <li>Hyper-V Virtualization Setup , VMWare </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section container">
+        <div class="section-header">
+            <h2>Projects & Network Topologies</h2>
+            <p>Architectural breakdowns of production deployments and advanced home-lab simulations.</p>
+        </div>
+        <div class="projects-grid">
+            
+            <div class="project-card">
+                <div class="project-tags">
+                    <span>Active Directory</span><span>DNS</span><span>DHCP </span> <span>GPO </span>
+                </div>
+                <h3>Enterprise Windows Server Infrastructure </h3>
+                <p> Engineered a complete corporate domain (192.168.10.0/24) supporting 31 employees across 5 distinct departments. Provisioned a Domain Controller with integrated DNS and DHCP MAC reservations. Secured the environment using custom Group Policies (GPOs) to restrict USB access, disable the Control Panel, and centralize Windows Updates. </p>
+                <div class="project-links">
+                    <a href="https://www.linkedin.com/posts/ehab-mohammed-859210297_windowsserver-activedirectory-grouppolicy-activity-7438267797714984960-UTYk?utm_source=share&utm_medium=member_android&rcm=ACoAAEfBncUBTMd4pL1stYPaQxWtj3izDtEJnP0" class="view-lab-btn" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i> -  View LinkedIn Post </a>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <div class="project-tags">
+                    <span>BGP & OSPF</span><span>VLANs</span><span>RPVST</span>
+                </div>
+                <h3>Multi-Branch Enterprise Infrastructure</h3>
+                <p>Designed and configured a scalable 3-branch enterprise network supporting over 100+ endpoints and 64 IP phones. Integrated 28 VLANs across multiple departments. Secured Layer 2 switching with RPVST, BPDU Guard, and Port Security, while establishing resilient inter-branch WAN connectivity using BGP peering over internal OSPF and EIGRP domains. Deployed core DHCP, DNS, and IP Telephony services.</p>
+                <div class="project-links">
+                   <a href="https://www.linkedin.com/posts/ehab-mohammed-859210297_networking-ccna-ccnp-activity-7430017088225865728-gIFU?utm_source=share&utm_medium=member_android&rcm=ACoAAEfBncUBTMd4pL1stYPaQxWtj3izDtEJnP0" class="view-lab-btn" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i> -  View LinkedIn Post </a>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <div class="project-tags">
+                    <span>VTP</span><span>EtherChannel</span><span>Rapid PVST</span><span>DHCP</span>
+                </div>
+                <h3>Dual-LAN Hierarchical Campus Network</h3>
+                <p>Engineered a Core/Distribution/Access network spanning two distinct LANs to support 180+ host devices. Automated VLAN management across 15 switches using VTP. Hardened Layer 2 edge ports with Port Security and PortFast. Achieved redundant high-speed uplinks via EtherChannel and optimized topology convergence using Rapid PVST. Handled Inter-VLAN routing via router sub-interfaces alongside centralized DHCP allocation.</p>
+                <div class="project-links">
+                   <a href="https://www.linkedin.com/posts/ehab-mohammed-859210297_im-excited-to-share-with-you-my-second-project-activity-7229484348536766465-zvts?utm_source=share&utm_medium=member_android&rcm=ACoAAEfBncUBTMd4pL1stYPaQxWtj3izDtEJnP0 " class="view-lab-btn" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i> -  View LinkedIn Post </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-light">
+        <div class="container max-w-sm">
+            <div class="section-header">
+                <h2>Initialize Connection</h2>
+                <p>Establish a peer-to-peer connection. Select a platform below to reach out directly.</p>
+            </div>
+            
+            <div class="social-links-grid">
+            
+                <a href="https://www.linkedin.com/in/ehab-mohammed-859210297?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-card linkedin">
+                    <div class="social-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                    <div class="social-info">
+                        <h3>LinkedIn</h3>
+                        <p>Professional Network & CV</p>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square external-arrow"></i>
+                </a>
+
+            
+                <a href="https://wa.me/+201018783419" target="_blank" rel="noopener noreferrer" class="social-card whatsapp">
+                    <div class="social-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                    <div class="social-info">
+                        <h3>WhatsApp</h3>
+                        <p>Instant Direct Message</p>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square external-arrow"></i>
+                </a>
+
+            
+                <a href="https://www.facebook.com/share/1H1Hxccvea/" target="_blank" rel="noopener noreferrer" class="social-card facebook">
+                    <div class="social-icon"><i class="fa-brands fa-facebook-f"></i></div>
+                    <div class="social-info">
+                        <h3>Facebook</h3>
+                        <p>Personal Profile</p>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square external-arrow"></i>
+                </a>
+
+            
+                <a href="https://www.instagram.com/ehab_tarek_l22?igsh=MTR2bDZlZDJtaDA5cg== " target="_blank" rel="noopener noreferrer" class="social-card instagram">
+                    <div class="social-icon"><i class="fa-brands fa-instagram"></i></div>
+                    <div class="social-info">
+                        <h3>Instagram</h3>
+                        <p>Stories & Lab Updates</p>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square external-arrow"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Ehab Mohamed. Built with HTML, CSS, and vanilla JavaScript. All routing loops resolved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
